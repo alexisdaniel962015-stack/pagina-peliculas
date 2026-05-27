@@ -1,0 +1,23 @@
+footer{
+    display: flex;
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    border-top: 1px solid var(--border);
+    gap: 16px;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: auto;
+}
+footer>p {
+    margin: 0;
+}
+footer>i {
+    display: inline-block;
+    font-size: 20px;
+    color: var(--footer-text);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+footer>i:hover {
+    color: var(--text-h);
+}

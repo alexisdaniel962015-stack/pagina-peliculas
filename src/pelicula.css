@@ -1,0 +1,23 @@
+.pelicula {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;
+}
+
+.pelicula img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.pelicula img:hover {
+  transform: scale(1.05);
+}
+
+.pelicula p {
+  text-align: center;
+  margin-top: 8px;
+}   

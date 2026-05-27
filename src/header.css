@@ -1,0 +1,24 @@
+header {
+    display: flex;
+    border-bottom: red 1px solid 
+}
+
+header>ul {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    margin: 0;
+}
+header>ul>li {
+    padding: 8px;
+    border-radius: 4px;
+    background-color: transparent;
+    color: white;
+}
+header>ul>li:hover {
+    background-color: red;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+}
